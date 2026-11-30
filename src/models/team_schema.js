@@ -30,8 +30,5 @@ export const team = sequelize.define('teams', {
         type: DataTypes.DATE,
         allowNull: false
     },
-    role: {
-        type: DataTypes.ENUM('owner', 'member'),
-        defaultValue: 'member',
-    }
-}, {timestamps: true});
+},
+    {timestamps: true});

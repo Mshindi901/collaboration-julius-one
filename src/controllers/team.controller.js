@@ -84,7 +84,7 @@ export const update_team = async(req, res) => {
         return res.status(500).json({success: false, message: 'Internal Server Error'});
     };
 };
-export const delete_team = async(req, res) => {
+    export const delete_team = async(req, res) => {
     try {
         const {id} = req.params;
         if(!id){
