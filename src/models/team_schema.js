@@ -28,6 +28,7 @@ export const team = sequelize.define('teams', {
     },
     date_created: {
         type: DataTypes.DATE,
+        defaultValue: DataTypes.NOW,
         allowNull: false
     },
 },
